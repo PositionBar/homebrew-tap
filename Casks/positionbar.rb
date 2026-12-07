@@ -1,8 +1,8 @@
 cask "positionbar" do
-  version "0.11.2"
-  sha256 "3f88de58eaeec2256d18eab08fdb55a1351b4e6d2d31b579cb2edd0d336a5801"
+  version "0.11.3"
+  sha256 "4472ab11fd2d5c22b2a8a36ca522e6b020919fe604b712e80a82465d42d14520"
 
-  url "https://github.com/PositionBar/releases/releases/download/positionbar-0.11.2-1831/PositionBar-0.11.2-1831.dmg"
+  url "https://github.com/PositionBar/releases/releases/download/positionbar-0.11.3-1840/PositionBar-0.11.3-1840.dmg"
   name "PositionBar"
   desc "Portfolio tracker for the macOS menu bar"
   homepage "https://positionbar.com/"
